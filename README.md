@@ -108,7 +108,7 @@ VIEWER  -------->    Dashboard only
 
 **Test samples postman Link:**
 
-**\[Download Collection]()**
+[Download Collection (Raw)](https://raw.githubusercontent.com/GATTU-VAMSHI/zorvyn-assessement-project/main/DataProcessing.postman_collection.json)
 
 
 
